@@ -1,0 +1,12 @@
+Estudiante: Juan Mateo López Gutiérrez
+Curso: Full Stack Jr. #31.
+
+A continuación se presentan los ejercicios de la guía de TypeScript POO. 
+Tomar en cuenta los siguientes puntos:
+
+- Para el ejercicio 1 correr en Live Server el archivo ejercicio_1.html.
+- Para el resto de ejercicios puede correr en la terminal `npm run` espacio y el número de ejercicio de acuerdo a:
+    - Ej. 2 = npm run index_2
+    - Ej. 3 = npm run index_3
+    - Ej. 4 = npm run index_4
+    - Ej. 5 = npm run index_5
